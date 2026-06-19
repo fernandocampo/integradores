@@ -1,0 +1,11 @@
+# Ignorar todos los archivos sueltos (ejecutables)
+*
+
+# NO ignorar las carpetas
+!*/
+
+# NO ignorar ningún archivo de código del alumno
+!*.cpp
+
+# ¡BLOQUEO EXTRA! Ignorar específicamente los temporales de Code Runner
+tempCodeRunnerFile*
